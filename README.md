@@ -77,17 +77,9 @@ If you will generate all outputs from scratch, you may continue to the
 next step. Otherwise, do the following:
 
  - Copy the contents of `saved-outputs` to new `outputs` directory.
- - Download the results from
-[https://drive.google.com/drive/folders/1MiwK6dKQWSTOG_3LINeixzGkbgWVR-pZ?usp=sharing]
-and place these files in a directory named `Structural SCC RF
-Experiments` within the `outputs` directory.
- - Download the file
-   [https://drive.google.com/file/d/1jJfnwWNs4Q7xZOaRp7f7J5AlnMgpjs2M/view?usp=sharing]
-   and unzip its contents into the `outputs` directory.
- - If you plan to run the results under traditional random forest
-   methods, download the results from
-   [https://drive.google.com/drive/folders/1RzwAnosTtprtV1EFYlhSYZ6_ACCR7atw?usp=sharing] and place these files in a directory named `Structural SCC RF
-Experiments - Traditional` within the `outputs` directory.
+ - Large, pre-generated outputs are available at [https://zenodo.org/records/24961052]. Download and extract the contents into the `outputs` directory. You should have three sub-directories: `Structural SCC RF
+Experiments` for the random forest results, `Structural SCC RF
+Experiments - Traditional` for the traditional version of the random forest, if you with to run that, and `distributions` if you prefer to skip the Monte Carlo generation of SCC distributions. 
 
 ### 2. Abstract search process (optional)
 
